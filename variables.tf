@@ -94,7 +94,7 @@ EOT
         v.type == null || (contains(["custom", "external", "system"], v.type))
       )
     ])
-    error_message = "must be one of: custom, external, system"
+    error_message = "must be one of: \"custom\", \"external\", \"system\""
   }
 }
 
